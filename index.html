@@ -177,6 +177,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <style id="langcss">.lang{display:inline-block;margin-left:10px;padding:7px 11px;border-radius:999px;border:1.5px solid rgba(255,255,255,.45);color:#fff!important;font-weight:700;font-size:.8rem;text-decoration:none;letter-spacing:.04em}.lang:hover{border-color:#ffcc00;color:#ffcc00!important}@media(max-width:480px){.lang{margin-left:6px;padding:6px 8px;font-size:.72rem}}@media(max-width:380px){.lang{padding:5px 7px}}header.top nav a.lang{display:inline-block!important}@media(max-width:420px){header.top .wrap{gap:4px}header.top nav a.lang{margin-left:4px!important;padding:5px 7px!important;font-size:.7rem!important}header.top .btn.home{margin-left:4px!important}.menu-btn{margin-left:4px!important}}@media(max-width:360px){header.top .btn.home{display:none!important}}@media(max-width:400px){.bar-top .stamp{display:none}}</style>
 <link rel="stylesheet" href="blinqx.css">
 <style>@media(max-width:700px){#blinqx-oplossingen .grid6{grid-template-columns:1fr!important}}</style>
+<style id="footercss">footer.bq-footer{display:block;padding:44px 0 28px}footer.bq-footer .wrap{display:block!important}footer.bq-footer .fgrid{display:grid!important;grid-template-columns:1.4fr 1fr 1fr;gap:28px}@media(max-width:760px){footer.bq-footer .fgrid{grid-template-columns:1fr}}footer.bq-footer .flogo{display:block;max-width:244px;width:100%;height:auto;margin-bottom:14px}footer.bq-footer h4{color:#fff;margin:0 0 8px;font-size:.95rem}footer.bq-footer p{margin:0;line-height:1.7;font-size:.88rem}footer.bq-footer .fbottom{border-top:1px solid rgba(255,255,255,.15);margin-top:28px;padding-top:18px}footer.bq-footer .fbottom p{margin:0 0 8px;font-size:.82rem}footer.bq-footer .fdisc{font-size:.76rem!important;opacity:.8}</style>
 </head>
 <body>
 
@@ -697,16 +698,25 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 </main>
 
-<footer>
-  <div class="wrap">
-    <div><strong style="color:#fff">Hypotheekonderzoek.nl<sup class="tm">™</sup></strong><br>Marktinformatie voor geldverstrekkers en overige productaanbieders<br>Een activiteit van <strong style="color:#ffcc00">Blinqx</strong></div>
-    <div class="colofon">
-      <strong style="color:#fff">Colofon</strong><br>
-      Blinqx (waaronder Blinqx Verzekering &amp; Hypotheek en het cloudplatform eBlinqx)<br>Hullenbergweg 109, 1101 CL Amsterdam<br>
-      KvK 84045132<br>
-      <a href="privacy.html">Privacyverklaring</a> · <a href="#methode">Methode &amp; mededinging</a> · <a href="regelgeving.html">Regelgeving</a> · <a href="whitepaper.html">Whitepaper</a> · <a href="voorbeeldrapport.html">Voorbeeldrapport</a> · <a href="voorbeeldrapport-orv.html">Voorbeeldrapport ORV</a> · <a href="methodologie.html">Methodologie</a> · <a href="over-ons.html">Over ons</a> · <a href="onderzoek-bieden-zonder-voorbehoud.html">Bieden zonder voorbehoud</a> · <a href="ai-onderzoek.html">AI-onderzoek</a><br>
-      <span style="font-size:.8rem">Deze site is geen juridisch of regelgevend advies. Aan de inhoud van deze site en de voorbeeldrapporten kunnen geen rechten worden ontleend. Op onze dienstverlening zijn onze algemene voorwaarden van toepassing, die u bij de offerte ontvangt.</span>
+<footer class="bq-footer">
+  <div class="wrap fgrid">
+    <div class="fcol">
+      <img src="img/blinqx-vh.png" alt="Blinqx Verzekering &amp; Hypotheek" width="244" height="42" class="flogo">
+      <p><strong style="color:#fff">Hypotheekonderzoek.nl<sup class="tm">™</sup></strong><br>Marktinformatie voor geldverstrekkers en overige productaanbieders<br>Een activiteit van Blinqx Verzekering &amp; Hypotheek</p>
     </div>
+    <div class="fcol">
+      <h4>Adres</h4>
+      <p>Hullenbergweg 109<br>1101 CL Amsterdam, NL</p>
+    </div>
+    <div class="fcol">
+      <h4>Contact</h4>
+      <p><a href="tel:+31207582111">020 - 758 21 11</a><br><a href="mailto:relatie-vh@blinqx.tech">relatie-vh@blinqx.tech</a><br><a href="https://verzekeringhypotheek.blinqx.tech/" target="_blank" rel="noopener">verzekeringhypotheek.blinqx.tech</a></p>
+    </div>
+  </div>
+  <div class="wrap fbottom">
+    <p>Blinqx (waaronder Blinqx Verzekering &amp; Hypotheek en het cloudplatform eBlinqx) · KvK 84045132</p>
+    <p class="flinks"><a href="privacy.html">Privacyverklaring</a> · <a href="regelgeving.html">Regelgeving</a> · <a href="whitepaper.html">Whitepaper</a> · <a href="voorbeeldrapport.html">Voorbeeldrapport</a> · <a href="voorbeeldrapport-orv.html">Voorbeeldrapport ORV</a> · <a href="methodologie.html">Methodologie</a> · <a href="over-ons.html">Over ons</a> · <a href="onderzoek-bieden-zonder-voorbehoud.html">Bieden zonder voorbehoud</a> · <a href="ai-onderzoek.html">AI-onderzoek</a></p>
+    <p class="fdisc">Deze site is geen juridisch of regelgevend advies. Aan de inhoud van deze site en de voorbeeldrapporten kunnen geen rechten worden ontleend. Op onze dienstverlening zijn onze algemene voorwaarden van toepassing, die u bij de offerte ontvangt.</p>
   </div>
 </footer>
 
