@@ -1,0 +1,133 @@
+/* Blinqx-huisstijl voor Hypotheekonderzoek.nl — laadt na de paginastijlen en overschrijft ze. */
+:root{
+  --bq-yellow:#ffcd00; --bq-yellow-soft:#fff3bf; --bq-black:#000; --bq-dark:#001023; --bq-ink:#0d1117;
+  --bq-bg:#f4f7f9; --bq-grey:#e4eaf1; --bq-muted:#4b5563;
+  --navy:#001023; --navy-2:#001023; --orange:#ffcd00; --orange-soft:#fff3bf; --ink:#0d1117; --bg:#f4f7f9;
+  --bq-cut:18px;
+}
+body{background:var(--bq-bg);color:var(--bq-ink)}
+h1,h2,h3{color:inherit;letter-spacing:-.02em}
+h1,h2{font-weight:800}
+
+/* ---------- kopbalk ---------- */
+header.top{background:var(--bq-yellow)!important;color:var(--bq-black)!important;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+header.top .logo{color:var(--bq-black)!important}
+header.top .logo span{color:var(--bq-black)!important;font-weight:600}
+header.top .logo svg path:first-child{fill:var(--bq-black)}
+header.top .logo svg path:last-child{fill:var(--bq-yellow)}
+header.top .tm,.logo .tm{color:var(--bq-black)}
+header.top nav a:not(.btn):not(.lang){color:var(--bq-black)!important;font-weight:600}
+header.top nav a:not(.btn):not(.lang):hover{text-decoration:underline;text-underline-offset:4px}
+header.top .btn:not(.home){background:var(--bq-black)!important;color:#fff!important}
+header.top .btn.home,header.top .lang,header.top .menu-btn{background:transparent!important;color:var(--bq-black)!important;border:1.5px solid var(--bq-black)!important}
+header.top .btn.home:hover,header.top .lang:hover,header.top .menu-btn:hover{background:var(--bq-black)!important;color:var(--bq-yellow)!important}
+.mlinks{background:var(--bq-yellow)!important;border-top:1px solid rgba(0,0,0,.15)!important}
+header.top nav .mlinks a{color:var(--bq-black)!important;border-bottom:1px solid rgba(0,0,0,.12)!important}
+
+/* ---------- knoppen ---------- */
+.btn{border-radius:2px!important;background:var(--bq-black);color:#fff!important;font-weight:700;letter-spacing:.01em}
+.btn:not(.home):not(.offer-btn):not(.ghost)::after,.btn.offer-btn::after{content:" →"}
+.btn:hover{background:#1f2937}
+.btn.ghost{background:transparent!important;border:1.5px solid currentColor}
+button.btn,.oform .btn,#vraagform .btn{background:var(--bq-black)}
+#contact .btn,#onderzoeksvraag .btn,.kern .btn{background:var(--bq-yellow)!important;color:var(--bq-black)!important}
+
+/* ---------- hero ---------- */
+.hero{background:var(--bq-yellow)!important;color:var(--bq-black)!important;clip-path:polygon(0 0,100% 0,100% calc(100% - 70px),0 100%);padding-bottom:120px!important}
+.hero h1,.hero .lead,.hero p{color:var(--bq-black)!important}
+.hero .lead{color:#1f2937!important}
+.hero .lead strong{color:var(--bq-black)!important;background:linear-gradient(transparent 58%,rgba(255,255,255,.75) 58%)}
+.hero .eyebrow,.hero .eyebrow[style]{color:var(--bq-black)!important;opacity:.85}
+.hero .ctas .btn{background:var(--bq-black)!important;color:#fff!important}
+.hero .ctas .btn.ghost{background:transparent!important;color:var(--bq-black)!important;border-color:var(--bq-black)!important}
+.hero .tm{color:var(--bq-black)}
+
+/* ---------- labels en accenten ---------- */
+.eyebrow{color:var(--bq-black);font-weight:700;letter-spacing:.06em}
+section[style*="navy"] .eyebrow,#contact .eyebrow,#onderzoeksvraag .eyebrow,.kern .eyebrow{color:var(--bq-yellow)!important}
+.tag{border-radius:0!important;background:var(--bq-yellow)!important;color:var(--bq-black)!important;font-weight:700}
+section h2{position:relative}
+.callout{border-left-color:var(--bq-yellow)!important;border-radius:0!important}
+.box[style*="border-left"]{border-left-color:var(--bq-yellow)!important}
+
+/* ---------- kaarten met afgeschuinde hoek ---------- */
+.card,.doc .box,.doc .toc,.faq details,.oform{border-radius:0!important;border:0!important;box-shadow:0 1px 2px rgba(16,24,40,.06),0 6px 18px rgba(16,24,40,.06)}
+.card,.doc .box,.doc .toc,.faq details{clip-path:polygon(var(--bq-cut) 0,100% 0,100% calc(100% - var(--bq-cut)),calc(100% - var(--bq-cut)) 100%,0 100%,0 var(--bq-cut))}
+.cat{border-top:0!important}
+.offer .card.hl{background:var(--bq-yellow-soft)!important;outline:0!important}
+.offer .card.hl .tag{background:var(--bq-black)!important;color:var(--bq-yellow)!important}
+.aud .card{box-shadow:0 10px 30px rgba(0,16,35,.12)}
+
+/* nummers als gele zeshoek */
+.feat .num,.chn i{background:var(--bq-yellow)!important;color:var(--bq-black)!important;border-radius:0!important;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);width:38px!important;height:42px!important}
+
+/* iconen in gele zeshoek */
+.ico{display:inline-grid;place-items:center;width:40px;height:44px;background:var(--bq-yellow);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);vertical-align:middle;margin-right:10px;flex:none}
+.ico img{width:24px;height:24px;display:block}
+h3.hico{display:flex;align-items:center}
+.cat.wide h3.hico{display:flex}
+
+/* ---------- donkere vlakken ---------- */
+.kern,#contact,#onderzoeksvraag,section[style*="var(--navy)"]{background:var(--bq-dark)!important}
+.kern .funnel>div{background:var(--bq-yellow)!important;color:var(--bq-black)!important}
+.oform{background:rgba(255,255,255,.06)!important;box-shadow:none}
+.person{border-radius:0!important;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+footer{background:var(--bq-black)!important;color:#c9d1db}
+footer strong[style*="#fff"],footer b{color:#fff}
+footer a{color:var(--bq-yellow)!important}
+
+/* ---------- secties met witte achtergrond ---------- */
+section[style*="background:#fff"]{background:#fff!important}
+#monitor,#whitepaper,#ai,#onderzoek{background:var(--bq-bg)}
+.wp{border-radius:0!important;border:0!important;border-top:0!important;clip-path:polygon(24px 0,100% 0,100% calc(100% - 24px),calc(100% - 24px) 100%,0 100%,0 24px);box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.wp-cta{background:var(--bq-yellow)!important;border-radius:0!important}
+
+/* ---------- teamfoto's als zeshoek ---------- */
+.team .av,img.av{border-radius:0!important;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);width:84px!important;height:92px!important;object-fit:cover}
+.team .card div.av{width:84px;height:92px}
+
+/* ---------- formulieren ---------- */
+.ogrid input,.ogrid select,.ogrid textarea{border-radius:0!important}
+
+/* ---------- inlogscherm ---------- */
+#gate{background:var(--bq-yellow)!important}
+#gate form{border-radius:0!important;clip-path:polygon(22px 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%,0 22px)}
+#gate .gl svg path:first-child{fill:var(--bq-black)}
+#gate .gl svg path:last-child{fill:var(--bq-yellow)}
+#gate .gl span{color:var(--bq-black)!important}
+#gate input{border-radius:0!important}
+#gate button{border-radius:2px!important;background:var(--bq-black)!important;color:#fff!important}
+#gate button::after{content:" →"}
+
+/* ---------- privacy en eenvoudige kop ---------- */
+body>header:not(.top){background:var(--bq-yellow)!important}
+body>header:not(.top) a{color:var(--bq-black)!important}
+body>header:not(.top) a span{color:var(--bq-black)!important}
+body>header:not(.top) .btn.home,body>header:not(.top) .lang{border:1.5px solid var(--bq-black)!important;background:transparent!important}
+
+/* ---------- voorbeeldrapporten ---------- */
+.bar-top{background:var(--bq-yellow)!important;color:var(--bq-black)!important}
+.bar-top b,.bar-top b span,.bar-top a b{color:var(--bq-black)!important}
+.bar-top .stamp{background:var(--bq-black)!important;color:var(--bq-yellow)!important;border-radius:0!important}
+.bar-top button.pr{background:var(--bq-black)!important;color:#fff!important;border-radius:2px!important}
+.bar-top .btn.home,.bar-top .lang{color:var(--bq-black)!important;border:1.5px solid var(--bq-black)!important;background:transparent!important}
+.cover{background:var(--bq-yellow)!important;color:var(--bq-black)!important;clip-path:polygon(0 0,100% 0,100% calc(100% - 60px),0 100%);padding-bottom:110px!important}
+.cover .ey,.cover p,.cover h1{color:var(--bq-black)!important}
+.cover h1 em{color:var(--bq-black)!important;background:linear-gradient(transparent 78%,#fff 78%)}
+.cover .warn{border-radius:0!important}
+.cover .meta div{background:rgba(255,255,255,.55)!important;border:0!important;color:#1f2937!important;border-radius:0!important}
+.cover .meta b{color:var(--bq-black)!important}
+.cover .warn{background:#fff!important;border-left-color:var(--bq-black)!important}
+.toc li{border-radius:0!important;border:0!important;box-shadow:0 1px 2px rgba(16,24,40,.06)}
+.toc li::before{background:var(--bq-yellow)!important;color:var(--bq-black)!important;border-radius:0!important;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.find{background:var(--bq-dark)!important;border-radius:0!important;clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px)}
+.find h3{color:var(--bq-yellow)!important}
+.ins{border-radius:0!important;background:var(--bq-yellow-soft)!important}
+.pill{border-radius:0!important}
+.chn{color:var(--bq-black)!important}
+.chn i{width:28px!important;height:31px!important}
+
+@media print{.hero,.cover{clip-path:none!important}}
+header.top .lang,header.top .menu-btn,.bar-top .lang{border-radius:2px!important}
+h3{hyphens:manual!important}
+.card h3.hico{line-height:1.25}
