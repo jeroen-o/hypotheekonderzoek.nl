@@ -1,2 +1,6 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /privacy.html
+Disallow: /en/privacy.html
+
+Sitemap: https://hypotheekonderzoek.nl/sitemap.xml
